@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Categories | MAISON ÉLAN</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/admin-categories.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="/" class="logo">MAISON ÉLAN</a>
+
+    <nav class="header-actions">
+      <a href="/admin.html">DASHBOARD</a>
+      <a href="/admin-products.html">PRODUCTS</a>
+      <a href="/admin-orders.html">ORDERS</a>
+      <a href="/">STORE</a>
+    </nav>
+  </header>
+
+  <main class="admin-section">
+
+    <div class="admin-heading">
+      <div>
+        <span class="admin-badge">ADMINISTRATION</span>
+        <h1>Manage Categories</h1>
+        <p>Organise the MAISON ÉLAN collection.</p>
+      </div>
+    </div>
+
+    <section class="admin-form-section">
+      <h2 id="category-form-title">Add New Category</h2>
+
+      <form id="category-form">
+        <input type="hidden" id="category-id">
+
+        <div class="form-grid">
+          <label>
+            Category Name
+            <input type="text" id="category-name" required>
+          </label>
+
+          <label>
+            Category Slug
+            <input type="text" id="category-slug" required>
+          </label>
+        </div>
+
+        <div class="admin-form-actions">
+          <button type="submit" class="primary-button" id="save-category">
+            SAVE CATEGORY
+          </button>
+
+          <button type="button" class="secondary-button" id="cancel-category-edit" hidden>
+            CANCEL
+          </button>
+        </div>
+
+        <p id="category-message"></p>
+      </form>
+    </section>
+
+    <section class="admin-products-section">
+      <div class="admin-section-heading">
+        <h2>Existing Categories</h2>
+        <button class="secondary-button" id="refresh-categories">
+          REFRESH
+        </button>
+      </div>
+
+      <p id="categories-message">Loading categories...</p>
+      <div id="categories-list" class="admin-categories-list"></div>
+    </section>
+
+  </main>
+
+</body>
+</html>

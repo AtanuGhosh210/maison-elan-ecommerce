@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | MAISON ÉLAN</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/checkout.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="/">MAISON <span>ÉLAN</span>
+      <small>THE ART OF TIMELESS TAILORING</small>
+    </a>
+    <div class="header-actions"><a href="/cart.html">BACK TO BAG</a></div>
+  </header>
+
+  <main class="checkout-section">
+    <p class="eyebrow">THE FINAL DETAILS</p>
+    <h1>Checkout.</h1>
+
+    <form id="checkout-form">
+      <h2>Shipping information</h2>
+
+      <label>Full name</label>
+      <input name="shippingName" required minlength="2">
+
+      <label>Phone number</label>
+      <input name="shippingPhone" type="tel"
+        pattern="[0-9]{10}" maxlength="10" required>
+
+      <label>Address</label>
+      <textarea name="shippingAddress" required></textarea>
+
+      <label>City</label>
+      <input name="shippingCity" required>
+
+      <label>PIN code</label>
+      <input name="shippingPin" pattern="[0-9]{6}"
+        maxlength="6" required>
+
+      <h2>Payment method</h2>
+
+      <label class="payment-option">
+        <input type="radio" name="paymentMethod"
+          value="COD" checked>
+        Cash on Delivery (COD)
+      </label>
+
+      <div id="checkout-total"></div>
+
+      <button type="submit" class="checkout-button">
+        PLACE ORDER
+      </button>
+
+      <p id="checkout-message" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

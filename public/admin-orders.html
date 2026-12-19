@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Orders | MAISON ÉLAN</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/admin-orders.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="/" class="logo">MAISON ÉLAN</a>
+
+    <nav class="header-actions">
+      <a href="/admin.html">DASHBOARD</a>
+      <a href="/admin-products.html">PRODUCTS</a>
+      <a href="/">STORE</a>
+    </nav>
+  </header>
+
+  <main class="admin-section">
+
+    <div class="admin-heading">
+      <div>
+        <span class="admin-badge">ADMINISTRATION</span>
+        <h1>Manage Orders</h1>
+        <p>View customer orders and manage their fulfilment status.</p>
+      </div>
+    </div>
+
+    <section class="admin-orders-section">
+      <div class="admin-section-heading">
+        <h2>All Orders</h2>
+        <button class="secondary-button" id="refresh-orders">
+          REFRESH
+        </button>
+      </div>
+
+      <p id="orders-message">Loading orders...</p>
+
+      <div id="admin-orders-list"></div>
+    </section>
+
+  </main>
+
+</body>
+</html>

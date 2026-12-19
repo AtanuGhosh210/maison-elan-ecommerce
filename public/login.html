@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | MAISON ÉLAN</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/auth.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="/">MAISON <span>ÉLAN</span>
+      <small>THE ART OF TIMELESS TAILORING</small>
+    </a>
+    <div class="header-actions"><a href="/">HOME</a></div>
+  </header>
+
+  <main class="auth-section">
+    <p class="eyebrow">WELCOME BACK</p>
+    <h1>Sign in.</h1>
+    <p class="muted">Access your MAISON ÉLAN account.</p>
+
+    <form id="login-form">
+      <label>Email address</label>
+      <input type="email" name="email" required>
+
+      <label>Password</label>
+      <input type="password" name="password" required>
+
+      <button type="submit" class="auth-button">SIGN IN</button>
+      <p id="auth-message" role="status"></p>
+    </form>
+
+    <p class="auth-switch">
+      New to MAISON ÉLAN? <a href="/register.html">Create an account</a>
+    </p>
+  </main>
+</body>
+</html>

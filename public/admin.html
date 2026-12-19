@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | MAISON ÉLAN</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/admin.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="/" class="wordmark">MAISON ÉLAN</a>
+
+    <nav class="main-nav">
+      <a href="/">STORE</a>
+      <a href="/admin-products.html">PRODUCTS</a>
+      <a href="/admin-categories.html">CATEGORIES</a>
+      <a href="/admin-orders.html">ORDERS</a>
+    </nav>
+  </header>
+
+  <main class="admin-section">
+
+    <div class="admin-heading">
+      <div>
+        <p class="eyebrow">MAISON ÉLAN MANAGEMENT</p>
+        <h1>Dashboard</h1>
+        <p>Welcome to your store administration panel.</p>
+      </div>
+      <span class="admin-badge">ADMINISTRATOR</span>
+    </div>
+
+    <div id="admin-message"></div>
+
+    <section class="stats-grid">
+
+      <article class="stat-card">
+        <p>TOTAL PRODUCTS</p>
+        <h2 id="total-products">—</h2>
+      </article>
+
+      <article class="stat-card">
+        <p>TOTAL ORDERS</p>
+        <h2 id="total-orders">—</h2>
+      </article>
+
+      <article class="stat-card">
+        <p>TOTAL CUSTOMERS</p>
+        <h2 id="total-customers">—</h2>
+      </article>
+
+      <article class="stat-card">
+        <p>TOTAL SALES</p>
+        <h2 id="total-sales">—</h2>
+      </article>
+
+    </section>
+
+    <section class="admin-quick-links">
+      <h2>Store Management</h2>
+
+      <div class="admin-links-grid">
+
+        <a href="/admin-products.html" class="admin-link-card">
+          <span>01</span>
+          <h3>Products</h3>
+          <p>Add, edit and manage your product catalogue.</p>
+          <strong>MANAGE PRODUCTS →</strong>
+        </a>
+
+        <a href="/admin-categories.html" class="admin-link-card">
+          <span>02</span>
+          <h3>Categories</h3>
+          <p>Organise your collections and product categories.</p>
+          <strong>MANAGE CATEGORIES →</strong>
+        </a>
+
+        <a href="/admin-orders.html" class="admin-link-card">
+          <span>03</span>
+          <h3>Orders</h3>
+          <p>View customer orders and update their status.</p>
+          <strong>MANAGE ORDERS →</strong>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>MAISON ÉLAN — ADMINISTRATION PANEL.</p>
+  </footer>
+
+</body>
+</html>
