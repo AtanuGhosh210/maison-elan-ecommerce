@@ -263,7 +263,7 @@ Database files:
 
 The database initialization and JavaScript seeding scripts are located in `server/scripts/`.
 
-See `docs/ER_DIAGRAM.md` for the entity relationship diagram.
+See `server/server/docs/ER_DIAGRAM.md` for the entity relationship diagram.
 
 ---
 
@@ -273,7 +273,7 @@ The application exposes REST API endpoints for authentication, products, categor
 
 Detailed endpoint documentation, request formats and access requirements are available in:
 
-`docs/API_DOCUMENTATION.md`
+`server/docs/API_DOCUMENTATION.md`
 
 Base URL:
 
